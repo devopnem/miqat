@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Miqat
+GenericName=Islamic Prayer Times
+Comment=Offline Islamic prayer times and Adhan alarms
+Exec=miqat
+Icon=miqat
+Terminal=false
+Categories=Utility;Clock;
+Keywords=salat;prayer;adhan;azan;islam;muslim;hijri;miqat;
+StartupNotify=true
+StartupWMClass=io.github.devopnem.Miqat
+X-Purism-FormFactor=Workstation;Mobile;

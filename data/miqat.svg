@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="#1c1c1e"/>
+  <g fill="#ffffff">
+    <!-- Minimalist crescent moon -->
+    <path d="M68 24a24 24 0 1 0 21.8 34.1 19 19 0 1 1-21.8-34.1z"/>
+    <!-- Minimalist mosque arch & dome base -->
+    <path d="M64 60c-16 0-28 12.5-28 28.5V102h18V87a10 10 0 0 1 20 0v15h18V88.5C92 72.5 80 60 64 60z"/>
+  </g>
+</svg>
